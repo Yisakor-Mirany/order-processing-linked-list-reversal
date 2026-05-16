@@ -1,0 +1,24 @@
+{
+  "name": "order-processing-linked-list-reversal",
+  "version": "1.0.0",
+  "description": "E-commerce order processing using a singly linked list with in-place reversal",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:verbose": "jest --verbose",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "linked-list",
+    "data-structures",
+    "e-commerce",
+    "order-processing",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
